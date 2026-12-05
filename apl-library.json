@@ -1,0 +1,20 @@
+{
+  "name": "pyvisa_sim",
+  "package": "PyVISA-sim",
+  "version": "1.0.0",
+  "title": "مكتبة pyvisa_sim — مكتبة pyvisa_sim للغة APL للغة APL",
+  "description": "مكتبة pyvisa_sim للغة APL. كلمات عربية للغة APL تلف حزمة pyvisa_sim.",
+  "entry": "pyvisa_sim_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyVISA-sim"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyvisa_sim"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyvisa_sim"
+}
